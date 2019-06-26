@@ -27,12 +27,13 @@ The last one is metagaming: basically abusing information and/or things that the
 
 === 2a: Basic Commands ===
 There are several commands for this map, the most basic of them are related to three things:
-1:The Camera
-2:Decoration
-3:Miscelanious
+* Camera
+* Unit Modification Commands
+* Miscellaneous
 They are to help you to either build the lands of your dreams, or help you in other things, while the terraining will be on a separate part of the tutorial, this will explain most of the other things, let’s do it in parts shall we?
 
-1: There are a couple camera commands, the two main commands are simple, the zooming, and the third person camera, the first is simple, you type –zoom 0-9999 to zoom in and out, with 1650 being the “default” camera zoom, now…to show this, images:
+==== Camera Commands ===
+There are a couple camera commands, the two main commands are simple, the zooming, and the third person camera, the first is simple, you type –zoom 0-9999 to zoom in and out, with 1650 being the “default” camera zoom, now…to show this, images:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104834337701888/unknown.png]]
 
@@ -44,8 +45,8 @@ You can see that it allows the camera to zoom very far back, allowing the player
 
 The second part, is the third person commands, the simple command is selecting an unit and pressing ESC twice
 
-The third set of commands is the Decoration commands…and there are many, but before that, there is one command you have to get before anything else
--start – it allows you to gain a builder that allows you to get the races of the map, you can use this command as much as you wish to get all the buildings you need.
+==== Unit Modification Commands ====
+The third set of commands is the '''Unit Modification Commands''' … and there are many. However, before that, there is one command you have to use before anything else: ''-start''. This command allows you to gain a '''Wandering Soul'', which allows you to actually build structures which produce units, you can use this command as much as you wish to get all the racial units that you need.
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104912624386077/unknown.png]]
 
