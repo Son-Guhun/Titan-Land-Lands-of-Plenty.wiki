@@ -5,7 +5,7 @@ __TOC__
 
 
 == 1: Introduction ==
-Greetings, this is an IN-DEPTH tutorial for the Warcraft 3 map Titan Land LoP, while this tutorial is for only this map at first, there are parts that might be useful for other RP maps, like other versions of Titan Land, now i shall start tutorial. 
+Greetings, this is an IN-DEPTH tutorial for the Warcraft 3 map Titan Land LoP. While this tutorial is first and foremost for the map, there are parts that apply for other RP maps, especially other versions of Titan Land.
 
 == 2: The Basics ==
 
@@ -19,11 +19,11 @@ Simply, ''In Character'' is when you are speaking as the character(s) and RPing 
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104730243334174/unknown.png]]
 
-At last, one last thing you should be wary is actions and metagaming, the first is basically when a character is making some form of action or another, usually you use “*” at the start and the end of quotes to represent it, an example of an action is:
+Finally, one last thing you should be wary is actions and metagaming. Actions, also known as emotes, are basically when a character is making some form of physical action. Usually, “*” is used at the start and the end of chat messages to represent indicate an action. For example:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104773310447656/unknown.png]]
 
-The last one is metagaming, basically abusing of information and/or things that the character should not have, like gaining items from nowhere, knowing where the enemy will attack with no clue, arriving at somewhere important even if he had no reason to be there, etc.
+The last one is metagaming: basically abusing information and/or things that the character should not have, like gaining items from nowhere, knowing where the enemy will attack without scouting, arriving at somewhere important even if he had no reason to be there, etc.
 
 === 2a: Basic Commands ===
 There are several commands for this map, the most basic of them are related to three things:
@@ -54,12 +54,12 @@ Now, the GRAND EMPEROR OF DARKNESS is looking good, but he needs his own name, s
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104950368927754/unknown.png]]
 
-Now, we have to make him fly and be massive for a proper Dark Lord, for this, we will use the –fly and –size commands, but for that, we need another unit, the deco modifier special, this guy.
+Now, we have to make him fly and be massive, as proper Dark Lord should be. In this regard, we will use the ''–fly'' and ''–size'' commands. For that, we need another unit, the Deco Modifier Special, this guy:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104987161100313/unknown.png]]
 
-Now, type the command(s) in this case, its –size 250 and –fly 300, once its done, click on unit 
-modifications on the Deco modifier and use the abilities you want on the unit or building you want.
+Now, type the command(s) in this case, its ''–size 250'' and ''–fly 300''. Once it's done, click on '''Unit 
+Modifications''' on the Deco Modifier and use the corresponding abilities on the unit or building which you want to modify.
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593105024998047757/unknown.png]]
 
