@@ -1,4 +1,4 @@
-# Lands of Plenty Beginner's Tutorial
+# Lands of Plenty Beginner's Guide
 *Written by no_one_only_me and edited by SonGuhun*
 
 ### Index
