@@ -78,3 +78,15 @@ Now, hes far bigger! And he floats.
 * ''-val'' (x): Sets the amount of change of terrain and trees.
 * ''-remove'': Removes an unit that you own that you selected.
 * ''-give'' (color): Gives an unit or building to a player.
+
+==== Terraining ====
+Now…the second part is simple, take the terraining builder who is right on the side of the decoration builder, and move him to the place you want to terrain, to terrain, just pick the terrain type and use –var to cycle by the variations.
+
+[[https://cdn.discordapp.com/attachments/439090977324662804/593112557728825360/unknown.png]]
+
+Now…lets turn this place into a green heaven, or at least, show how big the grass size can be, and for this, lets use the –val command several times to show sizes.
+
+[[https://cdn.discordapp.com/attachments/439090977324662804/593112592998858775/unknown.png]]
+
+In order, its -val 1 2 3 and 4 with possible to up to –val 10.
+The second is the terrain editor, but WARNING, don’t select it while having a spellcaster unit or builder selected, it might cause problems, the commands are –editor terrain to select it, and –editor none to unselect it.
