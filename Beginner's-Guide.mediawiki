@@ -9,6 +9,12 @@ Greetings, this is an IN-DEPTH tutorial for the Warcraft III map Titan Land Land
 
 == 2: The Basics ==
 
+=== Downloading and opening the map ===
+This section really only applies to users that are mostly new to Warcraft III itself, so it is a bit outside the scope of this guide. Please follow this link: [[Downloading-a-Warcraft-III-Map|Downloading a Warcraft III map]].
+
+=== Getting to know Titan Land ===
+
+
 === IC and OOC ===
 One of the most important things you should know regardless of what RP map it is, or even if you are RPing outside of WC3, is what is ''In Character'' ('''IC''') and what is ''Out of Character'' ('''OOC''').
 Simply put, ''In Character'' is when you are speaking as the character(s) and roleplaying normally. Ideally, most of your game's dialogue should be happening '''IC'''. An example of a simple RP quote would be like this:
