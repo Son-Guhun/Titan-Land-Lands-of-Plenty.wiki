@@ -5,25 +5,27 @@ __TOC__
 
 
 == 1: Introduction ==
-Greetings, this is an IN-DEPTH tutorial for the Warcraft 3 map Titan Land LoP. While this tutorial is first and foremost for the map, there are parts that apply for other RP maps, especially other versions of Titan Land.
+Greetings, this is an IN-DEPTH tutorial for the Warcraft III map Titan Land Lands of Plenty. While this tutorial is first and foremost for the map, there are parts that apply to other RP maps, especially other versions of Titan Land.
 
 == 2: The Basics ==
 
 === IC and OOC ===
-Most of the things you should know regardless of what RP map it is, is how to understand what is ''In Character'' ('''IC''') and what is ''Out of Character'' ('''OOC''').
-Simply, ''In Character'' is when you are speaking as the character(s) and RPing normally, this should be the main thing, an example of a simple RP quote would be like this:
+One of the most important things you should know regardless of what RP map it is, or even if you are RPing outside of WC3, is what is ''In Character'' ('''IC''') and what is ''Out of Character'' ('''OOC''').
+Simply put, ''In Character'' is when you are speaking as the character(s) and roleplaying normally. Ideally, most of your game's dialogue should be happening '''IC'''. An example of a simple RP quote would be like this:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104682256171008/unknown.png]]
 
-''Out of Character'' is you talking while you are not RPing, in order to express this in a fast way that people can understand it, you use “((“ or something similar to show that you aren’t RPing, an example would be like this:
+''Out of Character'' is when you are talking while you are not RPing. This can be use to settle disputes, to make smalltalk or to ask someone for help with a command. In order to express that you are '''OOC''' in a fast way that people will understand, you should use “((“ or a similar symbol to show that you aren’t RPing; an example would be like this:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104730243334174/unknown.png]]
 
-Finally, one last thing you should be wary is actions and metagaming. Actions, also known as emotes, are basically when a character is making some form of physical action. Usually, “*” is used at the start and the end of chat messages to represent indicate an action. For example:
+Finally, two last things you should be aware of are actions and metagaming. Actions, also known as emotes, are basically when a character is making some form of physical action. Usually, “*” is used at the start and the end of chat messages to indicate that an action is being taking. For example:
 
 [[https://cdn.discordapp.com/attachments/439090977324662804/593104773310447656/unknown.png]]
 
-The last one is metagaming: basically abusing information and/or things that the character should not have, like gaining items from nowhere, knowing where the enemy will attack without scouting, arriving at somewhere important even if he had no reason to be there, etc.
+This last aspect of roleplay is one to generally avoid: metagaming. Basically, it's abusing information and/or things that the character should not have: items gained from nowhere, knowing where the enemy will attack without scouting, arriving at somewhere important even if the character had no reason to be there, etc.
+
+Of course, sometimes metagaming is required to make the game more engaging. Maybe your character is too far away from the story in order to contribute anything. In this case, metagaming can be used to get your character closer to where the action is taking place. Usually, it's a good idea to ask people whether you can butt in, if the game has been going on for a long time and you haven't engaged with their story at all.
 
 === 2a: Basic Commands ===
 There are several commands for this map, the most basic of them are related to three things:
