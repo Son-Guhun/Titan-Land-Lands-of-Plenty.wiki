@@ -13,7 +13,25 @@ Greetings, this is an IN-DEPTH tutorial for the Warcraft III map Titan Land Land
 This section really only applies to users that are mostly new to Warcraft III itself, so it is a bit outside the scope of this guide. Please follow this link: [[Downloading-a-Warcraft-III-Map|Downloading a Warcraft III map]].
 
 === Getting to know Titan Land ===
+When you first load into the map, you will find yourself without any units in your starting location. There are 2 types of units in Titan Land: decorations and troops.
 
+==== Decorations ====
+Decorations are the units you will have the most of during the game. They can be created by deco builders, which you can buy from the Deco Tents inside of the Titan Palace (in the top right corner of the map).
+
+==== Troops ====
+Troops are trained in production buildings, which are built by racial builders, which you can train from the Race Selector.
+
+To obtain a race selector, you must first get a ''Wandering Soul'', which you can spawn with the '''-start''' command.
+
+<img src="https://lh3.googleusercontent.com/9Nd6OY1-lC487ohJLk_zYeHiIsBv4GM_wo1rbCj89vtx3_UWA99qBseBLOqCMNlUlZiZatuRcLw8vHa1hBzdZF4v2FY3I6BF14459SmlqKzoYhP9Qmulf9n2o9hMBLf0sd_VvS10SKMVm5uT4-O-j92baMeSDsmDgcsS3z38kQuG3DuEMMvWCEciA87JzKyYnQ2l_beHdNOewXOW5f_fHW99xw3UZ2Tcwq1ZCDTQp1-gDDBcDKNxuf3fvtqg5QHKXunC9bRPPSjjTpAc8yuio1WjTS89lymDZsns7S_L84f5b53doF31pVmungv2lA-uf_61x6Mfq3VuBTMEpFZ5WkXMtUf2JwqqC6L4aB9-QYXRxwaeleaWhs9dNh5oTCZCSLDcVOoBWdxfD3bHdHIXR19WdetIXFQD565j2UdB1kJKbOSkK0UN5hVv96tEr5d9LuVDb05CBkKi1lVNkd3eReY2xLKBDFpjWSI0zTFiTH_mPVbTzURg5386jCp5nTEnkAJ-_iUgIvPfuCJS3AgdsqZynnBY_NWviA70gPerb3CpPwypEVk_lzGyDyA6bA7rJPVisfI5H3FzvoN0mYfEklImDpLJ0bXTp-WOxZXJlO-b9Co6q5VsDQD0FE7zNjUkSMrJ88EhWaYln541ojDddeqA-f6dyUObDKAsrxSBAO9Wo6BKs3Fz9LQOFzwNP61A6-PSPF1hwXqHvADtPybMXsTe7KwgqGhA8dkIAsJLfvrb9ll4=w756-h460-no" >
+
+With your ''Wandring Soul'', you can now builder a Race Selector, which contains multiple submenus for different races.
+
+<img src="https://lh3.googleusercontent.com/tIrL96ShbEDS2wrB2_KLRXhFStAQQN6EkrIeCaPt_ooArIoXO0nxkBsVwL0ELYzcsY4IxZBYC4S51WDDIzQrzyllCxc-T2fHXrBWhfu0dOfcQ-iSvXVPvkSQM1XVxcwAAPwCeGh2Ww5mkSYAdOTorF7lh4-PY4jrNZcIt7Xb5r1-0xjrdMTYW81Nt5Xt4fl-GsXXdE6MTIB7mMknR5O1gO-tt3DEPUxcPV0I14h6O6rhL6L1NuuONZletrjSWt9e5pHWvVtT8NY0oFxnqBg9ebqWb7Tx0dJoD5YCBxVX6gDiJwEiSUpBDx7lVcwG1MDVICJOGgYIRwbpQQSC15nLPHEH_RQiK7CL62obkGfT_H2Xlu9LcaLz_lh-QnGCo2GVo7G7QER-QFqkj8ddUOFCbBEsaInafCWLUC7emRJjq9CauBOoXfImv_8Ij1xzv3XwPglK3Je1VhApqSn6RrbPO6_NKxJ8N99aqj2xmvwAWpAyz0ztMSKvVfRfHwjbVTFpX9S7zmEdLMCJS2KIW5FsZiIAdYfVOpiSfNbN9qzv2h-NeboWMvPlgIyUcJ3JYQJxTc7kAlUYGVQc5oNH3Z5dMLdeQYzuDp5vaLk64boGJNKvSHVZGxEvzLC72HQ8qeuAam6c8UgKUwzU7BXNJsh1Wn4VKzFxdRgIn_W81cC_3pxtBJLhJTz3aeE2cHbgYQVSKUc0cpe7BV_JUWQzwtdZBZ0aOk0C2S4cWtGhZVkdWkHn1H0R=w1153-h632-no" >
+
+In this example, we selected the Nihonjin builder from the Human submenu, and then we built the production buildings to make some troops.
+
+<img src="https://lh3.googleusercontent.com/NfcVMBwpqFmHZrFQTqJqgcDC9WgWI6NSiCsoMwgZ61qNGlmIgi_9Avu0PgnCQuWoMBVqviO1ZkJu0vYMwbX37smLqFNOT5Trsm8Atvnu0qM1shcX68AER-aeMd0LU7hcdlXvBvnANiSAKucmG0Y_n0sxvT65-WEHyhIK0kLUgX4xnk-DNbu6-hQi5g3off89BdnmMB-MMGIGtMYAmCEahta-f8bzrqyaFHEmWlklwM_hOGvcz3ckvA0s8bTeoukBHnY0T_GU9ssjscyXHaAWg0dSPETv29dxl3yxjL9JGvw08bHvqnOcwk9wBgfoDiVRCbCw0m_9SGQ-Mdv3Mr9R-1lz9raCGvnpl5nzV-culJyqpOgBymXJgqG1ltAEUj2WibipmPo9McBBnDqxtLZ4idGRLJQYO1kAjGvtQa4nAo9QUjjyi5z-ZtJjGdtwElWBCIACRXRpWAEZJm71FUWJomz8dD0sTU-V9HpIoAGt_FgcoAU7n04TeIvp-v2QoTruckE9oAxFCNSxg-G8oqc2l5Z7X5UAox_yaMSsvQtJVxgKZqGW0dhQRWYzSfvZN1eJiLg5cbIlHy4bXTP2y0ZXEn9-3X1ZHkAVz79yyBRsRIDeT6b5SvPwTzwpS9KApKrs1S1zNHRGF-2l3gN6R6XMU26lACuQLY_dEwert1IcPAvsRi9yDp7wxsahgsRzhKFzKXAJYLpXn_XYLJHtUdr44qGUZnE5a5EhRXX-CDQsvyDQMbEX=w890-h632-no">
 
 === IC and OOC ===
 One of the most important things you should know regardless of what RP map it is, or even if you are RPing outside of WC3, is what is ''In Character'' ('''IC''') and what is ''Out of Character'' ('''OOC''').
