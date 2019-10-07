@@ -76,15 +76,15 @@ Now, hes far bigger! And he floats.
 
 ==== Basic Commands List ====
 
-* ''-anim X'': Plays an animation, like –anim work to make the worker units and peasants to work.
+* ''-anim X'': Plays an animation, like -anim death.
 * ''-speed X'': Sets up the speed of the animation, so its really fast or slow.
-* ''-vertex'' (R G B T): Sets the colors the unit have, R G B T is Red,Green, Blue and Transparency, the more of one color it is, the more it has, the default is 100 100 100 0.
-* ''-face X'': Sets up the facing of an unit or building, the default is 270.
-* ''-fly X'': Sets an unit to levitate above ground 0 is the default).
-* ''-size X'': Sets an unit’s size, 100 is normally the default size, but some buildings have different ones.
-* ''-select no'': Makes an unit non-selectable, for decoration and easier Saving and Loading builds, workers have an ability to make them selectable.
-* ''-val'' (x): Sets the amount of change of terrain and trees.
-* ''-remove'': Removes an unit that you own that you selected.
+* ''-rgb'' (R G B T): Sets the colors the unit have, R G B T is Red,Green, Blue and Transparency, the more of one color it is, the more it has. (Default: 100 100 100 0).
+* ''-face X'': Sets up the facing of an unit or building (Default: 270).
+* ''-fly X'': Sets an unit to levitate above ground (Default: 0).
+* ''-size X'': Sets an unit’s size, most units have 100 size, though some are resized by default (Default: 100).
+* ''-select no'': Makes a decoration unselectable. When you are finished with a build, you should make all your decorations unselecable, as this will greatly reduce lag in multiplayer.
+* ''-val'' (x): Sets the area of the Make Selectable ability and the terrain abilities.
+* ''-remove'': Removes all your selected units (that you own) from the game. If you are the Titan, you can remove units that don't belong to you.
 * ''-give'' (color): Gives an unit or building to a player.
 
 ==== Terraining ====
