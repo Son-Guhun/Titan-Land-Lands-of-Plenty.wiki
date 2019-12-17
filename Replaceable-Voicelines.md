@@ -1,3 +1,6 @@
+This page contains a list of voice lines that can be replaced for custom ones, either because they are duplicates, aren't that distinctive or have similar voice lines (see <-> entires).
+
+
 * Ancients of
   * War
   * Wind
