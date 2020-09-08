@@ -5,7 +5,6 @@ Guides:
 *[[Downloading a Warcraft III map]]
 
 Developers:
-
 *[[Docs]]
 *[[Building a release version]]
 *[[Replaceable Voicelines]]
