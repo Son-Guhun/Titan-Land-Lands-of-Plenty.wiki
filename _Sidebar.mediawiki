@@ -1,10 +1,10 @@
 [[Home]]
 
 Guides:
-- [[Beginner's Guide]]
-- [[Downloading a Warcraft III map]]
+*[[Beginner's Guide]]
+*[[Downloading a Warcraft III map]]
 
 Developers:
-- [[Docs]]
-- [[Building a release version]]
-- [[Replaceable Voicelines]]
+*[[Docs]]
+*[[Building a release version]]
+*[[Replaceable Voicelines]]
