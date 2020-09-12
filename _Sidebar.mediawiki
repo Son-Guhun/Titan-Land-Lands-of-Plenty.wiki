@@ -6,5 +6,6 @@ Guides:
 
 Developers:
 *[[Docs]]
+*[[Development Philosophy]]
 *[[Building a release version]]
 *[[Replaceable Voicelines]]
