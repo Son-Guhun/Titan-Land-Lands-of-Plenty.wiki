@@ -1,1 +1,3 @@
-[[Why function interfaces aren't used]]
+This document contains a few ideas behind decisions that were made during LoP's development.
+
+[[Why vJass function interfaces aren't used]]
