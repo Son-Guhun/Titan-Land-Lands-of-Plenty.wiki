@@ -5,6 +5,7 @@ Guides:
 *[[Downloading a Warcraft III map]]
 
 Developers:
+*[[New Developer's Guide]]
 *[[Docs]]
 *[[Development Philosophy]]
 *[[Building a public release]]
