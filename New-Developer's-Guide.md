@@ -19,3 +19,19 @@ JASS has no standard library that defines useful data structures, so LoP uses it
   * A 0-indexed List of elements implemented as a continuous segment in a Table. Normally contains integers, but has the ability to define lists for other types (generics).
 * LinkedHashSet
   * A Set of integers which remembers the order elements were added in, and in which elements can be inserted at any point. Cannot contain the value 0.
+
+### How LoP Handles units
+
+## Decorations
+A special designation for units in LoP, which can be checked using the `LoP_IsUnitDecoration()` function.
+
+## Unit Indexer
+Like many Warcraft III projects, LoP makes use of a unit indexer. A unit indexer is a system that assigns each unit a unique integer id whenever it enters the map, which normally (including in LoP) is stored using the unit's user User Data (using the natives `GetUnitUserData` and `SetUnitUserData`). These ids are mostly used for combat mechanics purposes, so they are not assigned to decorations.
+
+## Unselectable Units
+There are two types of unselectable units in the map:
+
+* Units that were given the Locust ability.
+* Decorations that were converted to an `effect`.
+
+Handling Locust units is not that hard for the most part, the main difference when enumerating them is that they do now show up in enumerations that use `rects`. Special Effects, however, are handled very specifically, and there are many libraries related to their inner workings. For starters, you should focus on understanding the SpecialEffect and the DecorationSFX libraries.
