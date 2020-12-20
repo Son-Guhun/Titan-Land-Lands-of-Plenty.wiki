@@ -42,7 +42,7 @@ When units are removed from the game, any data attached to them must be cleared 
 
 Decorations are instantly removed from the game whenever they are killed, so detecting their removal is easy. However, when it comes to units, there are many removal conditions that don't have specific events to detect them (summoned units expiring, archer and hippo when merging, etc.). Thus this removal detection needs to be done by the Unit Indexer.
 
-## UI
+## User Interface
 
 Patch 1.31 added many UI natives that really expanded what map makers could do to offer a better user experience. The "UI" folder in LoP contains all the basic libraries used in UI elements. One of these is the Screen library, which is used to create most UI menus in the map. A "Screen" is an immovable UI element... that is, unlike a window, it has a static place on the screen that cannot be altered by the user.
 
