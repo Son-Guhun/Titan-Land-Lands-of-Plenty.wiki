@@ -41,3 +41,9 @@ Handling Locust units is not that hard for the most part, the main difference wh
 When units are removed from the game, any data attached to them must be cleared in order to avoid memory leaks and possible bugs when a newly created unit is given the same handle id as an old removed one. Since boolexprs are pretty slow, and also to avoid creating too many extraenous functions, cleanup is performed in a single trigger in LoP, which calls cleanup functions for many libraries.
 
 Decorations are instantly removed from the game whenever they are killed, so detecting their removal is easy. However, when it comes to units, there are many removal conditions that don't have specific events to detect them (summoned units expiring, archer and hippo when merging, etc.). Thus this removal detection needs to be done by the Unit Indexer.
+
+## UI
+
+Patch 1.31 added many UI natives that really expanded what map makers could do to offer a better user experience. The "UI" folder in LoP contains all the basic libraries used in UI elements. One of these is the Screen library, which is used to create most UI menus in the map. A "Screen" is an immovable UI element... that is, unlike a window, it has a static place on the screen that cannot be altered by the user.
+
+Most UI libraries have documentation written for them, and also have a lot less requirements than gameplay-related libraries, so they form a less complex web of libraries. Therefore it should be easier to wrap your head around them.
