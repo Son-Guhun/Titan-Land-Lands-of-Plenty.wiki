@@ -26,7 +26,7 @@ JASS has no standard library that defines useful data structures, so LoP uses it
 A special designation for units in LoP, which can be checked using the `LoP_IsUnitDecoration()` function.
 
 ### Unit Indexer
-Like many Warcraft III projects, LoP makes use of a unit indexer. A unit indexer is a system that assigns each unit a unique integer id whenever it enters the map, which normally (including in LoP) is stored using the unit's user User Data (using the natives `GetUnitUserData` and `SetUnitUserData`). These ids are mostly used for combat mechanics purposes, so they are not assigned to decorations.
+Like many Warcraft III projects, LoP makes use of a unit indexer. A unit indexer is a system that assigns each unit a unique integer id whenever it enters the map, which normally (including in LoP) is stored using the unit's user User Data (using the natives `GetUnitUserData` and `SetUnitUserData`). These ids are mostly used for combat mechanics purposes, so they are not assigned to decorations. A Unit Indexer is also useful for detecting when a unit is removed from the game, which is necessary for running clean up routines.
 
 ### Unselectable Units
 There are two types of unselectable units in the map:
@@ -35,3 +35,9 @@ There are two types of unselectable units in the map:
 * Decorations that were converted to an `effect`.
 
 Handling Locust units is not that hard for the most part, the main difference when enumerating them is that they do now show up in enumerations that use `rects`. Special Effects, however, are handled very specifically, and there are many libraries related to their inner workings. For starters, you should focus on understanding the SpecialEffect and the DecorationSFX libraries.
+
+## Cleaning up unit data
+
+When units are removed from the game, any data attached to them must be cleared in order to avoid memory leaks and possible bugs when a newly created unit is given the same handle id as an old removed one. Since boolexprs are pretty slow, and also to avoid creating too many extraenous functions, cleanup is performed in a single trigger in LoP, which calls cleanup functions for many libraries.
+
+Decorations are instantly removed from the game whenever they are killed, so detecting their removal is easy. However, when it comes to units, there are many removal conditions that don't have specific events to detect them (summoned units expiring, archer and hippo when merging, etc.). Thus this removal detection needs to be done by the Unit Indexer.
