@@ -1,3 +1,5 @@
+These are step-by-step instructions to be followed when preparing a version of the map for official release:
+
 All function calls are made in a python shell which has executed the builder.py script.
 
 1. commit(DEVELOPMENT)
