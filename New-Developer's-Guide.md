@@ -13,7 +13,7 @@ One of the most revolutionary libraries ever created for JASS was NewTable, made
 Titan Land LoP makes extensive use of the Table, and also defines a couple of libraries that are based on Table: ConstTable and HashtableWrapper. Both of these libraries use an API that is identical to Table's, so if you learn one API you should be capable of using the others.
 
 ### Data Structures
-JASS has no standard library that defines useful data structures, so LoP uses it's own. All data structures in LoP are hashtable-based, so there is virtually no limit to the number of instances and the number of stored elements.
+JASS has no standard library that defines useful data structures, so LoP uses its own. All data structures in LoP are hashtable-based, so there is virtually no limit to the number of instances and the number of stored elements.
 
 * ArrayList
   * A 0-indexed List of elements implemented as a continuous segment in a Table. Normally contains integers, but has the ability to define lists for other types (generics).
@@ -34,7 +34,7 @@ There are two types of unselectable units in the map:
 * Units that were given the Locust ability.
 * Decorations that were converted to an `effect`.
 
-Handling Locust units is not that hard for the most part, the main difference when enumerating them is that they do now show up in enumerations that use `rects`. Special Effects, however, are handled very specifically, and there are many libraries related to their inner workings. For starters, you should focus on understanding the SpecialEffect and the DecorationSFX libraries.
+Handling Locust units is not that hard for the most part, the main difference when enumerating them is that they do not show up in enumerations that use `rects`. Special Effects, however, are handled very specifically, and there are many libraries related to their inner workings. For starters, you should focus on understanding the SpecialEffect and the DecorationSFX libraries.
 
 ### Cleaning up unit data
 
